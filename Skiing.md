@@ -7,3 +7,6 @@
 * Northstar, covered by Epic Pass
 * [Nevada Nordic](https://nevadanordic.org/)
 * Plumas Ski Club has [longboard races](https://www.plumasskiclub.org/web/index.php/longboard-races) which are apparently entertaining
+* Robb's Hut
+* Glacier Point
+* Lassen (the whole length, multiple days)
