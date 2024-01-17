@@ -1,6 +1,8 @@
 
 # Downhill
 
+* [Mt Shasta](https://www.skipark.com/) is 3.5 hrs north. [[Dunsmuir]] is a cute place to stay.
+
 
 # X-Country
 
