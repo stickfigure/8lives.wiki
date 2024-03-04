@@ -15,9 +15,9 @@ I've tried to link to notable examples
 
 # Tahoe Donner
 
-* ["Tahoe Donner Cabin"](https://www.snowpals.org/tahoe-rentals/) $4900/mo
-  * 3bd/3ba
-  * pics on [Zillow](https://www.zillow.com/homedetails/14234-Glacier-View-Dr-Truckee-CA-96161/19453370_zpid/?view=public)
+* [14234 Glacier View Dr](https://www.snowpals.org/tahoe-rentals/) $4900/mo
+  * 3bd/3ba, lots of beds
+  * Pics on [Zillow](https://www.zillow.com/homedetails/14234-Glacier-View-Dr-Truckee-CA-96161/19453370_zpid/?view=public)
 
 # Truckee
 
