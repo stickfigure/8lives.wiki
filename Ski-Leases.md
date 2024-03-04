@@ -29,6 +29,9 @@
   * 4bd
   * Pics on [Zillow](https://www.zillow.com/homedetails/13665-Davos-Dr-Truckee-CA-96161/19452956_zpid/?view=public)
 
+* [13829 Ski View Loop](https://www.zillow.com/homedetails/13829-Skiview-Loop-Truckee-CA-96161/19453399_zpid/) $4400/mo
+  * From https://www.sbst.org/ski-leases ("Traditional A Frame Cabin")
+
 ## Truckee
 
 Truckee seems to be about $1k to $2k more expensive than Soda Springs.
