@@ -10,6 +10,8 @@
 
 # Areas & Specific Houses
 
+These should all be considered examples, next year's availability/pricing might be different
+
 ## Soda Springs
 
 * [Day Camp](https://www.donnersummitrentals.com/rentals/day-camp/) $4000/mo
