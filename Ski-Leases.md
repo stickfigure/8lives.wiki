@@ -33,7 +33,6 @@
 
 Truckee seems to be about $1k to $2k more expensive than Soda Springs.
 
-
-
+## South Lake Tahoe
 
 
