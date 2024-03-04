@@ -10,6 +10,7 @@ I've tried to link to notable examples
   * Lots of nice looking options, unfortunately no indication of pricing but probably similar?
 
 * [Sugar Bowl Ski Team](https://www.sbst.org/ski-leases) has ski lease listings
+  * Search for "Wiggins"
 
 # Truckee
 
