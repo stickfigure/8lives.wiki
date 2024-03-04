@@ -13,6 +13,12 @@ I've tried to link to notable examples
   * Search for "Wiggins" also https://glidecycles.com/assets/Wigloo-Ski-Lease-Flyer.pdf
     * 3bd but unclear bed arrangement
 
+# Tahoe Donner
+
+* ["Tahoe Donner Cabin"](https://www.snowpals.org/tahoe-rentals/) $4900/mo
+  * 3bd/3ba
+  * pics on [Zillow](https://www.zillow.com/homedetails/14234-Glacier-View-Dr-Truckee-CA-96161/19453370_zpid/?view=public)
+
 # Truckee
 
 These seem to be about $1k to $2k more expensive than Soda Springs.
