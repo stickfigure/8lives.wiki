@@ -10,7 +10,8 @@ I've tried to link to notable examples
   * Lots of nice looking options, unfortunately no indication of pricing but probably similar?
 
 * [Sugar Bowl Ski Team](https://www.sbst.org/ski-leases) has ski lease listings
-  * Search for "Wiggins"
+  * Search for "Wiggins" also https://glidecycles.com/assets/Wigloo-Ski-Lease-Flyer.pdf
+    * 3bd but unclear bed arrangement
 
 # Truckee
 
