@@ -9,6 +9,12 @@
 * [Tahoe Truckee Homes](https://www.tahoetruckeehomes.com/rentals/?group=ski-lease-seasonal)
 * [Tahoe Vacation Rentals](https://www.tahoevacationrentals.com/ski-lease) [listings](https://tahoevacationrentals.myintellirent.com/listings)
 * [Truckee Mountain Vacation Rentals](https://www.tmvr.com/search-rentals/winter-lease/)
+* [Donner Lake Vacations](https://www.donnerlakevacations.com/long-term-31-day-rentals)
+* [Tahoe Mountain Properties](https://tahoemtproperties.com/ski-leases/)
+* [Tahoe Truckee Vacations](https://www.tahoetruckeevacations.com/ski-rentals)
+* [Think Truckee](https://www.tmvr.com/ski-lease/)
+* [Tahoe Moon Properties](https://www.tahoemoonproperties.com/cabins-and-house-rentals)
+* [Hauserman Rental Group](https://www.enjoytahoe.com/ski-lease)
 
 # Areas & Specific Houses
 
