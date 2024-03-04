@@ -25,6 +25,10 @@
   * 3bd/3ba, lots of beds
   * Pics on [Zillow](https://www.zillow.com/homedetails/14234-Glacier-View-Dr-Truckee-CA-96161/19453370_zpid/?view=public)
 
+* [13665 Davos Dr](https://www.snowpals.org/tahoe-rentals/) $5800/mo all utils included (this year, at least)
+  * 4bd
+  * Pics on [Zillow](https://www.zillow.com/homedetails/13665-Davos-Dr-Truckee-CA-96161/19452956_zpid/?view=public)
+
 ## Truckee
 
 Truckee seems to be about $1k to $2k more expensive than Soda Springs.
