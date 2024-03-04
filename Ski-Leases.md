@@ -7,6 +7,7 @@
 * [Snowpals](https://www.snowpals.org/tahoe-rentals/) has rentals but also a board for joining other people's skileases. The rentals board includes a lot of airbnb/vrbo listings that can be taken as long-term rentals (not via those websites). Not area specific.
 * [Tahoe Getaways](https://www.tahoegetaways.com/vacation-rentals/truckee-ski-leases#q=im_nid%24rc_core_term_landing_pages%24tid%3A%2280%22)
 * [Tahoe Truckee Homes](https://www.tahoetruckeehomes.com/rentals/?group=ski-lease-seasonal)
+* [Tahoe Vacation Rentals](https://www.tahoevacationrentals.com/ski-lease) [listings](https://tahoevacationrentals.myintellirent.com/listings)
 
 # Areas & Specific Houses
 
